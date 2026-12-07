@@ -1,0 +1,22 @@
+How to turn this into a .geode file (no folders needed)
+
+1. On github.com, make a new repository called "turbo".
+
+2. Click "uploading an existing file".
+   Open the unzipped folder, press Ctrl+A to pick ALL the files,
+   and drag them onto the GitHub page. Click "Commit changes".
+
+3. Now add the build file:
+   Click "Add file" > "Create new file".
+   In the name box, type exactly:   .github/workflows/main.yml
+   (When you type the "/" GitHub makes the folders by itself.)
+   Open build-workflow.txt, copy everything in it, and paste it into the big box.
+   Click "Commit changes".
+
+4. Click the "Actions" tab. The build starts by itself (about 5-10 minutes).
+
+5. When it has a green tick, click it, scroll down to "Artifacts"
+   and download "Build Output".
+
+6. Inside is blueeatswaffles.turbo.geode.
+   Put it in your Geometry Dash folder > geode > mods. Open GD and press Tab.

@@ -1,0 +1,45 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091"
+	},
+	"id": "blueeatswaffles.turbo",
+	"name": "Turbo",
+	"version": "v1.0.0",
+	"developer": "BlueEatsWaffles",
+	"description": "A fast Mega Hack-style mod menu: noclip, speedhack, StartPos switcher, hitboxes, replay bot, video maker, Pathfinder bot and 100+ more options.",
+	"settings": {
+		"menu-key": {
+			"type": "string",
+			"name": "Menu key",
+			"description": "The key that opens and closes Turbo. Inside the menu (Interface > Keys) you can pick any key you want.",
+			"default": "Tab",
+			"one-of": [
+				"Tab",
+				"`",
+				"Insert",
+				"Home",
+				"End",
+				"Delete",
+				"PgUp",
+				"PgDn",
+				"F1",
+				"F2",
+				"F3",
+				"F4",
+				"F5",
+				"F6",
+				"F7",
+				"F8",
+				"F9",
+				"F10",
+				"F11",
+				"F12",
+				"B",
+				"M",
+				"Q",
+				"Y"
+			]
+		}
+	}
+}
