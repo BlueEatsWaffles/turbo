@@ -8,6 +8,7 @@
 #include <cstdio>
 #include <cstring>
 #include <string>
+#include <type_traits>
 #include <unordered_map>
 #include <vector>
 
@@ -685,9 +686,9 @@ bool segmented(char const* idl, int* v, char const* const* items, int count) {
         }
         bool hov = ImGui::IsItemHovered();
         ImGui::PopID();
-        float near = 1.f - util::clamp(std::fabs(pos - static_cast<float>(i)), 0.f, 1.f);
+        float closeness = 1.f - util::clamp(std::fabs(pos - static_cast<float>(i)), 0.f, 1.f);
         ImVec2 ts = textSize(items[i]);
-        Col tc = theme::mix(hov ? t.text : t.textDim, t.accentText, near);
+        Col tc = theme::mix(hov ? t.text : t.textDim, t.accentText, closeness);
         dl->PushClipRect(ImVec2(p.x + cw * i, p.y), ImVec2(p.x + cw * (i + 1), p.y + h), true);
         text(dl, ImVec2(p.x + cw * i + (cw - ts.x) * 0.5f, p.y + (h - ts.y) * 0.5f), theme::col(tc), items[i]);
         dl->PopClipRect();
